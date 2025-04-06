@@ -19,7 +19,8 @@ This is the Technical Writing Portfolio of Yoginee Mandke.
 * As an Example: Token Type: Bearer and Secret key - sk_test_51RAk7BBTpRy7TbzehHf71V5C1BYWCitbc5pnb9wXWM1F1vALp1J8bEmkUt6WNycvNDBhpZTL1GnyPDAvWa7uaIiE00bc3EhxRf
 
 ## Request And Responses of Stripe API
-
+`200` OK
+`400` Bad Response
 
 ## Functionality
 
@@ -29,9 +30,9 @@ As a developer using Stripe API you can:
 * You can perform `GET` operation.
 * End point for this operation: `{{baseUrl}}/v1/balance`
 
-* Response
+## Responses
 -> In response you will get code as below
--> Reponse Code `200: Ok`
+-> Response Code `200: Ok`
 -> Code returned is:
 `{`
     `"object": "balance",`
