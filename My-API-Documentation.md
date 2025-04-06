@@ -1,0 +1,35 @@
+This is the Technical Writing Portfolio of Yoginee Mandke.
+
+# Sample Stripe API Documentation
+
+## Introduction
+-> What is Stripe API; The Stripe API is organized around REST. Our API has predictable resource-oriented URLs, accepts form-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes, authentication, and verbs; This API is used for Financial Services
+
+## How to connect to Stripe API
+-> To connect to Stripe API, you need to use the https://api.stripe.com base URL.
+-> You also need to register for an account to Stripe.com, to get full access.
+
+## How to authenticate to Stripe API
+-> Go to your Stripe Account
+-> Search for Stripedev
+-> Click on Developers API
+-> You will get Secret Key there
+-> Stripe API supports Bearer Token type of authentication
+-> As an Example: Token Type: Bearer and Secret key - sk_test_51RAk7BBTpRy7TbzehHf71V5C1BYWCitbc5pnb9wXWM1F1vALp1J8bEmkUt6WNycvNDBhpZTL1GnyPDAvWa7uaIiE00bc3EhxRf
+
+## Request And Responses of Stripe API
+
+
+## Functionality
+
+As a developer using Stripe API you can:
+-> Check balance of a credit card
+->Check billing information
+-> check invoices
+
+
+
+
+
+
+
