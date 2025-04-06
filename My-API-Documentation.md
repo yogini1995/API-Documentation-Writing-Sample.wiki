@@ -3,11 +3,11 @@ This is the Technical Writing Portfolio of Yoginee Mandke.
 # Sample Stripe API Documentation
 
 ## Introduction
--> What is Stripe API; The Stripe API is organized around REST. Our API has predictable resource-oriented URLs, accepts form-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes, authentication, and verbs; This API is used for Financial Services
+*  What is Stripe API; The Stripe API is organized around REST. Our API has predictable resource-oriented URLs, accepts form-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes, authentication, and verbs; This API is used for Financial Services
 
 ## How to connect to Stripe API
--> To connect to Stripe API, you need to use the https://api.stripe.com base URL.
--> You also need to register for an account to Stripe.com, to get full access.
+* To connect to Stripe API, you need to use the https://api.stripe.com base URL.
+* You also need to register for an account to Stripe.com, to get full access.
 
 ## How to authenticate to Stripe API
 -> Go to your Stripe Account
