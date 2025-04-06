@@ -25,9 +25,9 @@ This is the Technical Writing Portfolio of Yoginee Mandke.
 As a developer using Stripe API you can:
 -> Check balance of a credit card
 You can use the balance request to check available amount in credit card.
-You can perform GET operation.
+You can perform `GET` operation.
 End point for this operation:
-**{{baseUrl}}/v1/balance**
+`{{baseUrl}}/v1/balance`
 
 
 
