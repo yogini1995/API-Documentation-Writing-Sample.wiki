@@ -27,7 +27,7 @@ As a developer using Stripe API you can:
 You can use the balance request to check available amount in credit card.
 You can perform GET operation.
 End point for this operation:
-{{baseUrl}}/v1/balance
+**{{baseUrl}}/v1/balance**
 
 
 
