@@ -15,6 +15,7 @@ This is the Technical Writing Portfolio of Yoginee Mandke.
 * Click on Developers API
 * You will get Secret Key there
 * Stripe API supports Bearer Token type of authentication
+
 * As an Example: Token Type: Bearer and Secret key - sk_test_51RAk7BBTpRy7TbzehHf71V5C1BYWCitbc5pnb9wXWM1F1vALp1J8bEmkUt6WNycvNDBhpZTL1GnyPDAvWa7uaIiE00bc3EhxRf
 
 ## Request And Responses of Stripe API
@@ -27,6 +28,34 @@ As a developer using Stripe API you can:
 * You can use the balance request to check available amount in credit card.
 * You can perform `GET` operation.
 * End point for this operation: `{{baseUrl}}/v1/balance`
+
+* Response
+-> In response you will get code as below
+-> Reponse Code `200: Ok`
+-> Code returned is:
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "usd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "usd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `]`
+`}`
+
 
 
 
